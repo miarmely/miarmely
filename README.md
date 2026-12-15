@@ -3,7 +3,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123054,100:0369A1&height=240&section=header&text=Mert%20Akdemir&fontSize=65&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20%26%20Distributed%20Systems&descSize=17&descAlignY=56&animation=fadeIn" alt="Mert Akdemir"/>
+<div align="center">
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,100:0369A1&amp;height=220&amp;section=header&amp;text=Mert%20Akdemir&amp;fontSize=60&amp;fontColor=FFFFFF&amp;fontAlignY=40"
+    alt="Mert Akdemir"
+  />
+</div>
 
 <a href="https://mertakdemir.com">
   <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio"/>
@@ -286,7 +292,17 @@ An experimental push-to-talk communication system connecting web applications an
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=miarmely&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miarmely&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
+<div align="center">
+
+  <h3>Primary Languages</h3>
+
+  <img src="https://skillicons.dev/icons?i=cs,ts,js,postgres,py&theme=dark" alt="Primary languages"/>
+
+  <br/>
+
+  <sub>Backend · Full Stack · Database Engineering</sub>
+
+</div>
 
 <br/>
 
