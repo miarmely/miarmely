@@ -6,8 +6,8 @@
 <div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,100:0369A1&amp;height=220&amp;section=header&amp;text=Mert%20Akdemir&amp;fontSize=60&amp;fontColor=FFFFFF&amp;fontAlignY=40"
-    alt="Mert Akdemir"
+    src="./assets/banner.png"
+    alt="Mert Akdemir - Software Engineer"
   />
 </div>
 
