@@ -308,10 +308,6 @@ An experimental push-to-talk communication system connecting web applications an
 
 <img width="70%" src="https://streak-stats.demolab.com?user=miarmely&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub contribution streak"/>
 
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=miarmely&bg_color=0D1117&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution graph"/>
-
 </div>
 
 <!-- ==================== CONTACT ==================== -->
